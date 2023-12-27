@@ -1,1 +1,0 @@
-MultipartFile은 null체크할 때 isEmpty()를 사용한다.
